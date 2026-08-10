@@ -1,0 +1,13 @@
+# Dependências do serviço de personalização
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+pydantic==2.9.2
+pandas==2.2.3
+# model/model.pkl foi serializado com scikit-learn 1.8.0. Artefatos pickle
+# do sklearn não têm compatibilidade garantida entre versões.
+scikit-learn==1.8.0
+numpy==2.1.1
+
+# dev / testes
+pytest==8.3.3
+httpx==0.27.2

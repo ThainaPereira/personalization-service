@@ -1,0 +1,10 @@
+# Arquivos e diretórios a serem ignorados pelo Docker ao construir a imagem do serviço de personalização.
+
+__pycache__/
+*.pyc
+.pytest_cache/
+tests/
+scripts/
+.git/
+data/processed/
+*.md
